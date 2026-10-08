@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { getImgUrl } from "../../services/api";
 import styles from "./RepoList.module.css";
 
 const RepoList = ({ onOpen }) => {
@@ -6,10 +7,7 @@ const RepoList = ({ onOpen }) => {
   const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState("");
   const apiUrl = import.meta.env.VITE_API_URL;
-  const selectByLanguage =
-    filter === ""
-      ? data.projects
-      : data.projects.filter((s) => s.language === filter);
+  const selectByLanguage = filter === "" ? data.projects : data.projects.filter((s) => s.language === filter);
 
   useEffect(() => {
     fetch(apiUrl)
@@ -19,22 +17,6 @@ const RepoList = ({ onOpen }) => {
         setLoading(false);
       });
   }, []);
-
-  function getImgUrl(language) {
-    if (language === "Java") {
-      return "https://raw.githubusercontent.com/umfrancisco/developer-portfolio-react/refs/heads/main/src/assets/java-icon.svg";
-    }
-    if (language === "JavaScript") {
-      return "https://raw.githubusercontent.com/umfrancisco/developer-portfolio-react/refs/heads/main/src/assets/javascript-icon.svg";
-    }
-    if (language === "Go") {
-      return "https://raw.githubusercontent.com/umfrancisco/developer-portfolio-react/refs/heads/main/src/assets/go-icon.svg";
-    }
-    if (language === "TypeScript") {
-      return "https://raw.githubusercontent.com/umfrancisco/developer-portfolio-react/refs/heads/main/src/assets/typescript-icon.svg";
-    }
-    return "unknown";
-  }
 
   if (loading) {
     return (
