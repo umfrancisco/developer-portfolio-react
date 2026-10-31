@@ -1,24 +1,12 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { getImgUrl } from "../../services/api";
 import styles from "./RepoList.module.css";
 
-const RepoList = ({ onOpen }) => {
-  const [data, setData] = useState([]);
-  const [loading, setLoading] = useState(true);
+const RepoList = ({ onOpen, data, loading }) => {
   const [filter, setFilter] = useState("");
-  const apiUrl = import.meta.env.VITE_API_URL;
   const selectByLanguage = filter === "" ? data.projects : data.projects.filter((s) => s.language === filter);
 
-  useEffect(() => {
-    fetch(apiUrl)
-      .then((res) => res.json())
-      .then((data) => {
-        setData(data);
-        setLoading(false);
-      });
-  }, []);
-
-  if (loading) {
+  if (loading || data.details === null) {
     return (
       <div className="container">
         <div className="loader"></div>
