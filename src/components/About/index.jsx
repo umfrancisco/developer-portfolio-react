@@ -7,7 +7,7 @@ function About({ onOpen }) {
         <h3>About me</h3>
 
         <div>
-          <p>Full Stack developer focused on JavaScript + TypeScript + React</p>
+          <p>Full Stack developer focused on TypeScript + React + Java + Spring Boot</p>
           <p>Strong interest in system design, APIs, and databases</p>
           <p>Experience building RESTful services and data pipelines</p>
           <p>Currently improving skills in distributed systems & cloud</p>
