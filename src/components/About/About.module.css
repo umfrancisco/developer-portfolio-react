@@ -8,3 +8,47 @@
   font-size: 16px;
   font-weight: normal;
 }
+
+.about > p {
+  font-family: var(--primary-font);
+}
+
+.tech {
+  width: 100%;
+  overflow: hidden;
+  padding: 8px 0;
+}
+
+.techTrack {
+  display: flex;
+  width: max-content;
+  animation: scroll 40s linear infinite;
+}
+
+.techGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 8px;
+  flex-shrink: 0;
+}
+
+.techGroup img {
+  height: 28px;
+  width: auto;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .techTrack {
+    animation: none;
+  }
+}
