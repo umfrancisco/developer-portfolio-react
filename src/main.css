@@ -2,7 +2,13 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+  --main-font: "JetBrains Mono", monospace;
+  --secondary-font: "IBM Plex Mono", monospace;
+  --text-color: #fff;
+  --secondary-text-color: #00FF00;
 }
 
 body {

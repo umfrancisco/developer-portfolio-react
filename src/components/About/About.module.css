@@ -1,5 +1,10 @@
 
 .about {
-  margin: 0 16px;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("");
+  margin: 32px 16px;
+}
+
+.about > h2 {
+  font-family: var(--secondary-font), monospace;
+  font-size: 16px;
+  font-weight: normal;
 }
