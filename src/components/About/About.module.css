@@ -1,16 +1,36 @@
 
 .about {
-  margin: 32px 16px;
+  margin: 0 16px;
 }
 
 .about > h2 {
-  font-family: var(--secondary-font), monospace;
+  font-family: var(--ibm), monospace;
   font-size: 16px;
   font-weight: normal;
+  margin: 32px 0;
 }
 
 .about > p {
-  font-family: var(--primary-font);
+  font-family: var(--jetbrains);
+  margin: 32px 0;
+}
+
+.links {
+  margin: 32px 0;
+  display: flex;
+  gap: 16px;
+}
+
+.links a {
+  text-decoration: none;
+  border: 1px var(--green) solid;
+  color: var(--white);
+  font-family: "Share Tech Mono", monospace;
+  padding: 4px 6px;
+}
+
+.links a:hover {
+  background-color: var(--green);
 }
 
 .tech {

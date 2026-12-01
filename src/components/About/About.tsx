@@ -5,10 +5,10 @@ function About() {
     <div className={styles.about}>
       <h2>Bem vindo, Bienvenido, Welcome, Bienvenue, Willkommen, ようこそ, 欢迎</h2>
       <p>Desenvolvedor Full Stack com ênfase em Java + Spring Boot + React + TypeScript</p>
-      <div>
-        <button>Meus projetos</button>
-        <button>GitHub</button>
-        <button>Linkedin</button>
+      <div className={styles.links}>
+        <a href="#">Meus projetos</a>
+        <a href="https://github.com/umfrancisco">GitHub</a>
+        <a href="#">Linkedin</a>
       </div>
       <div className={styles.tech}>
         <div className={styles.techTrack}>

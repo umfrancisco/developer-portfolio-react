@@ -15,7 +15,7 @@
 }
 
 .title {
-  font-family: var(--primary-font);
+  font-family: var(--jetbrains);
 }
 
 .links {
@@ -24,13 +24,13 @@
 }
 
 .links a {
-  font-family: var(--secondary-font);
-  color: var(--primary-text-color);
+  font-family: var(--ibm);
+  color: var(--white);
   text-decoration: none;
 }
 
 .links a:hover {
-  color: var(--secondary-text-color);
+  color: var(--green);
 }
 
 .toggle {
