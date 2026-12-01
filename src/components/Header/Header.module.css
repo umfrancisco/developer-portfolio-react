@@ -29,7 +29,12 @@
   text-decoration: none;
 }
 
+.links li {
+  list-style-type: none;
+}
+
 .links a:hover {
+  cursor: pointer;
   color: var(--green);
 }
 
