@@ -1,4 +1,4 @@
-import styles from "./About.module.css";
+import styles from "./Home.module.css";
 
 function About() {
   return (
