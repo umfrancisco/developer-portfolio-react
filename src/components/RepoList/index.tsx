@@ -3,11 +3,7 @@ import { getImgUrl } from "../../services/api";
 import styles from "./RepoList.module.css";
 import { projects } from "../../data";
 
-type Props = {
-  onOpen: () => void;
-}
-
-const RepoList = ({ onOpen }: Props) => {
+const RepoList = () => {
   const [filter, setFilter] = useState("");
   const selectByLanguage = filter === "" ? projects : projects.filter((s) => s.language === filter);
 
@@ -25,7 +21,6 @@ const RepoList = ({ onOpen }: Props) => {
               <option value="TypeScript">TypeScript</option>
             </select>
           </div>
-          <button onClick={onOpen}>Close</button>
         </div>
       </div>
       <ul className={styles["list"]}>

@@ -1,10 +1,6 @@
 import styles from "./About.module.css";
 
-type Props = {
-  onOpen: () => void;
-}
-
-function About({ onOpen }: Props) {
+function About() {
   return (
     <div className="container">
       <div className={styles["content"]}>
@@ -49,8 +45,6 @@ function About({ onOpen }: Props) {
           <p>Collaborative teams with strong engineering culture</p>
           <p>Opportunities to grow in JavaScript, TypeScript and React</p>
         </div>
-
-        <button onClick={onOpen}>Check out my selected projects</button>
       </div>
     </div>
   );

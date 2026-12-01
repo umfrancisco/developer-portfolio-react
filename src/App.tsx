@@ -1,24 +1,15 @@
-import { useState } from "react";
-import Profile from "./components/Profile";
 import RepoList from "./components/RepoList";
 import About from "./components/About";
+import Header from "./components/Header";
 
 function App() {
-  const [isOpen, setIsOpen] = useState(false);
-
-  function handleIsOpen() {
-    setIsOpen((o) => !o);
-  }
 
   return (
-    <div>
-      <Profile />
-      {isOpen ? (
-        <RepoList onOpen={handleIsOpen} />
-      ) : (
-        <About onOpen={handleIsOpen} />
-      )}
-    </div>
+    <main className="container">
+      <Header />
+      <About />
+      <RepoList />
+    </main>
   );
 }
 
