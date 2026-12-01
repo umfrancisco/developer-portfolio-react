@@ -1,4 +1,4 @@
-export function getImgUrl(language) {
+export function getImgUrl(language: string) {
   if (language === "Java") {
     return "https://raw.githubusercontent.com/umfrancisco/developer-portfolio-react/refs/heads/main/src/assets/java-icon.svg";
   }

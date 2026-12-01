@@ -1,18 +1,15 @@
 import { useState } from "react";
 import { getImgUrl } from "../../services/api";
 import styles from "./RepoList.module.css";
+import { projects } from "../../data";
 
-const RepoList = ({ onOpen, data, loading }) => {
+type Props = {
+  onOpen: () => void;
+}
+
+const RepoList = ({ onOpen }: Props) => {
   const [filter, setFilter] = useState("");
-  const selectByLanguage = filter === "" ? data.projects : data.projects.filter((s) => s.language === filter);
-
-  if (loading || data.details === null) {
-    return (
-      <div className="container">
-        <div className="loader"></div>
-      </div>
-    );
-  }
+  const selectByLanguage = filter === "" ? projects : projects.filter((s) => s.language === filter);
 
   return (
     <div className="container">

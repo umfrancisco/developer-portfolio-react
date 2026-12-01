@@ -1,6 +1,10 @@
 import styles from "./About.module.css";
 
-function About({ onOpen }) {
+type Props = {
+  onOpen: () => void;
+}
+
+function About({ onOpen }: Props) {
   return (
     <div className="container">
       <div className={styles["content"]}>
