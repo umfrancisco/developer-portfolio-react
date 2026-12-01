@@ -8,7 +8,7 @@ function About() {
       <div className={styles.links}>
         <a href="#">Meus projetos</a>
         <a href="https://github.com/umfrancisco">GitHub</a>
-        <a href="#">Linkedin</a>
+        <a href="https://www.linkedin.com/in/francisco-guitler/">Linkedin</a>
       </div>
       <div className={styles.tech}>
         <div className={styles.techTrack}>

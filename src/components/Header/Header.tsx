@@ -14,6 +14,7 @@ function Header() {
       <div className={`${styles.links} ${isOpen ? styles.open : styles.hidden}`}>
         <a href="#">Inicio</a>
         <a href="#">Projetos</a>
+        <a href="#">Formação</a>
         <a href="#">Contato</a>
       </div>
     </header>
