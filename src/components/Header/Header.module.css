@@ -4,6 +4,14 @@
   justify-content: space-between;
   padding: 32px 0;
   border-bottom: 1px solid #fff;
+  margin: 0 16px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
 }
 
 .title {
@@ -23,4 +31,35 @@
 
 .links a:hover {
   color: #00FF00;
+}
+
+.toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .header {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .toggle {
+    display: flex;
+    cursor: pointer;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+  
+  .open {
+    margin-top: 32px;
+    display: flex;
+    width: 100%;
+    justify-content: end;
+  }
+
+  .hidden {
+    display: none;
+  }
 }
