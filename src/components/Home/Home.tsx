@@ -3,7 +3,7 @@ import styles from "./Home.module.css";
 function About() {
   return (
     <div className={styles.about}>
-      <h2>Bem vindo, Bienvenido, Welcome, Bienvenue, Willkommen, ようこそ, 欢迎</h2>
+      <h2>Bem-vindo, Bienvenido, Welcome, Bienvenue, Willkommen, ようこそ, 欢迎</h2>
       <p>Desenvolvedor Full Stack com ênfase em Java + Spring Boot + React + TypeScript</p>
       <div className={styles.links}>
         <a href="#">Meus projetos</a>
