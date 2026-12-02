@@ -14,7 +14,7 @@ function About() {
           <NavLink to="https://github.com/umfrancisco">GitHub</NavLink>
         </li>
         <li>
-          <NavLink to="https://www.linkedin.com/in/francisco-guitler/">Linkedin</NavLink>
+          <NavLink to="https://www.linkedin.com/in/francisco-guitler/">LinkedIn</NavLink>
         </li>
       </div>
       <div className={styles.tech}>

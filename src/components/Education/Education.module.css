@@ -1,0 +1,18 @@
+
+.list {
+  margin: 16px;
+  font-family: var(--jetbrains);
+}
+
+.item {
+  border-bottom: 1px var(--gray) dashed;
+  padding: 16px 0;
+}
+
+.item > h4 {
+  font-weight: normal;
+}
+
+.item > p {
+  font-family: var(--ibm);
+}
