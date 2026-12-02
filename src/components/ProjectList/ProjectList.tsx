@@ -34,7 +34,7 @@ function Projects() {
     <div className={styles.projects}>
       <h3># Projetos selecionados</h3>
       <div className={styles.list}>
-        {featured.map(project => <ProjectItem key={project.name} project={project} />)}
+        {featured.map(project => <ProjectItem key={project.id} project={project} />)}
       </div>
       <div className={styles.nav}>
         <button className={styles.btn} onClick={handlePreviousPage}>Anterior</button>

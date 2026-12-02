@@ -17,7 +17,7 @@ function ProjectItem({ project }: Props) {
         <h3>{project.name}</h3>
         <p>{project.description}</p>
         <div className={styles.tags}>
-          {project.tech.map(t => <span>{t}</span>)}
+          {project.tech.map(t => <span key={t}>{t}</span>)}
         </div>
       </div>
     </div>

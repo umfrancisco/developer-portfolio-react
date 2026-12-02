@@ -27,10 +27,10 @@ function Education() {
   return (
     <div className={styles.list}>
       {education.map(e => (
-        <div className={styles.item}>
-          <h4>{e.title}</h4>
-          <p>{e.school}</p>
-          <p>{e.status}</p>
+        <div className={styles.item} key={e.title}>
+          <h4># {e.title}</h4>
+          <p>& {e.school}</p>
+          <p>& {e.status}</p>
         </div>
       ))}
     </div>
