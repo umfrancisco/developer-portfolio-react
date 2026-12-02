@@ -10,7 +10,28 @@
 }
 
 .content {
+  border-top: 1px var(--white) solid;
   margin-bottom: 64px;
+}
+
+.content h3 {
+  margin: 16px 0;
+}
+
+.content p {
+  font-size: 14px;
+}
+
+.link {
+  text-decoration: none;
+  color: var(--gray);
+}
+
+.link > p {
+  display: flex;
+  justify-content: end;
+  font-size: 11px;
+  margin: 8px 0;
 }
 
 .tags {

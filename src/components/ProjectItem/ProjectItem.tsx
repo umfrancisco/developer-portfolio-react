@@ -9,8 +9,9 @@ function ProjectItem({ project }: Props) {
 
   return (
     <div className={styles.card}>
-      <a href={project.link}>
+      <a className={styles.link} href={project.link}>
         <img src={project.imgUrl} />
+        <p>Visitar projeto</p>
       </a>
       <div className={styles.content}>
         <h3>{project.name}</h3>
