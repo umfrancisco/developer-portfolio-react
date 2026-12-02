@@ -9,27 +9,34 @@ function Projects() {
   const [count, setCount] = useState(1);
   const featured = projects.slice(page, page + 3);
 
+  const scrollTopSmooth = () => {
+    window.scrollTo({ behavior: "smooth", top: 0, left: 0 });
+  }
+
   const handleNextPage = () => {
     if (count >= numberPages) return;
     setCount(i => i + 1);
     setPage(i => i + 3);
+    scrollTopSmooth();
   }
 
   const handlePreviousPage = () => {
     if (page <= 0) return;
     setPage(i => i - 3);
     setCount(i => i - 1);
+    scrollTopSmooth();
   }
 
   return (
     <div className={styles.projects}>
-      <h2>Projetos selecionados</h2>
-      <div>
-        <button onClick={handlePreviousPage}>Anterior</button>
-        {<button onClick={handleNextPage}>Próximo</button>}
-      </div>
+      <h3># Projetos selecionados</h3>
       <div className={styles.list}>
         {featured.map(project => <ProjectItem key={project.name} project={project} />)}
+      </div>
+      <div className={styles.nav}>
+        <button className={styles.btn} onClick={handlePreviousPage}>Anterior</button>
+        <span>Página {count}</span>
+        <button className={styles.btn} onClick={handleNextPage}>Próximo</button>
       </div>
     </div>
   );

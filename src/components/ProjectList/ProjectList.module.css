@@ -1,10 +1,30 @@
 
 .projects {
   margin: 0 16px;
+  font-family: var(--ibm);
 }
 
-.projects > h2 {
+.projects > h3 {
+  margin: 32px 0;
   font-family: var(--jetbrains);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin: 32px 0;
+}
+
+.btn {
+  border: 1px var(--green) solid;
+  font-family: var(--ibm);
+  padding: 4px 6px;
+  background-color: #000;
+  color: var(--white);
+}
+
+.btn:hover {
+  cursor: pointer;
 }
 
 .list {
