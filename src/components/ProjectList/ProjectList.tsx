@@ -4,7 +4,7 @@ import ProjectItem from "../ProjectItem/ProjectItem";
 import styles from "./ProjectList.module.css";
 
 function Projects() {
-  const numberPages = Math.floor((projects.length / 3) + (projects.length % 3));
+  const numberPages = Math.ceil(projects.length / 3);
   const [page, setPage] = useState(0);
   const [count, setCount] = useState(1);
   const featured = projects.slice(page, page + 3);
