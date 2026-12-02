@@ -6,12 +6,12 @@
 }
 
 .card img {
+  margin-top: 32px;
   width: 100%;
 }
 
 .content {
   border-top: 1px var(--white) solid;
-  margin-bottom: 64px;
 }
 
 .content h3 {
@@ -37,7 +37,7 @@
 .tags {
   position: absolute;
   left: 16px;
-  bottom: 16px;
+  top: 16px;
   display: flex;
   gap: 8px;
 }

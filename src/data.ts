@@ -32,7 +32,7 @@ export const projects: Project[] = [
   {
     name: "games-ecommerce-react",
     description: "Desenvolvimento de uma aplicação web para uma loja de jogos eletrônicos e hardware, utilizando React e JavaScript. O projeto tem como objetivo construir uma interface interativa e responsiva para apresentação e navegação de produtos, aplicando conceitos de componentização, gerenciamento de estado, consumo de APIs e boas práticas de desenvolvimento frontend.",
-    tech: ["React", "JavaScript", "HTML5", "CSS3"],
+    tech: ["React", "JavaScript", "HTML", "CSS"],
     link: "https://github.com/umfrancisco/games-ecommerce-react-project",
     imgUrl: "https://raw.githubusercontent.com/umfrancisco/developer-portfolio-react/refs/heads/main/src/assets/games-ecommerce-react-project.png",
   },
