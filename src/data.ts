@@ -34,7 +34,7 @@ export const projects: Project[] = [
     description: "Project built with React and JavaScript for a games and hardware store.",
     tech: ["React", "JavaScript", "HTML5", "CSS3"],
     link: "https://github.com/umfrancisco/games-ecommerce-react-project",
-    imgUrl: "https://placehold.co/600x400",
+    imgUrl: "https://raw.githubusercontent.com/umfrancisco/developer-portfolio-react/refs/heads/main/src/assets/games-ecommerce-react-project.png",
   },
   {
     name: "v62-tier1-team-01",
