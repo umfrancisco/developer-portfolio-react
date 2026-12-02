@@ -10,7 +10,7 @@ function ProjectItem({ project }: Props) {
   return (
     <div className={styles.card}>
       <a href={project.link}>
-        <img src="https://placehold.co/600x400" />
+        <img src={project.imgUrl} />
       </a>
       <div className={styles.content}>
         <h3>{project.name}</h3>
