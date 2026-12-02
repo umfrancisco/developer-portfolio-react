@@ -1,3 +1,4 @@
+import { NavLink } from "react-router-dom";
 import styles from "./Home.module.css";
 
 function About() {
@@ -6,9 +7,15 @@ function About() {
       <h2>Bem-vindo, Bienvenido, Welcome, Bienvenue, Willkommen, ようこそ, 欢迎</h2>
       <p>Desenvolvedor Full Stack com ênfase em Java + Spring Boot + React + TypeScript</p>
       <div className={styles.links}>
-        <a href="#">Meus projetos</a>
-        <a href="https://github.com/umfrancisco">GitHub</a>
-        <a href="https://www.linkedin.com/in/francisco-guitler/">Linkedin</a>
+        <li>
+          <NavLink to="/projetos">Meus Projetos</NavLink>
+        </li>
+        <li>
+          <NavLink to="https://github.com/umfrancisco">GitHub</NavLink>
+        </li>
+        <li>
+          <NavLink to="https://www.linkedin.com/in/francisco-guitler/">Linkedin</NavLink>
+        </li>
       </div>
       <div className={styles.tech}>
         <div className={styles.techTrack}>

@@ -21,6 +21,10 @@
   gap: 16px;
 }
 
+.links li {
+  list-style-type: none;
+}
+
 .links a {
   text-decoration: none;
   border: 1px var(--green) solid;
