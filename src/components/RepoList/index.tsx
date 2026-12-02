@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { getImgUrl } from "../../services/api";
 import styles from "./RepoList.module.css";
 import { projects } from "../../data";
 
@@ -28,7 +27,7 @@ const RepoList = () => {
           <li className={styles["listItem"]} key={project.name}>
             <img
               className={styles["langIcon"]}
-              src={getImgUrl(project.language)}
+              // src={getImgUrl(project.language)}
               alt={project.language}
             />
             <div className={styles["repoContainer"]}>
