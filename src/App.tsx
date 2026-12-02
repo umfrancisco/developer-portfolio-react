@@ -2,7 +2,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Education from "./components/Education/Education";
 import Header from "./components/Header/Header";
 import Home from "./components/Home/Home";
-import Projects from "./components/Projects/Projects";
+import ProjectList from "./components/ProjectList/ProjectList";
 import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
 
@@ -14,7 +14,7 @@ function App() {
         <Header />
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/projetos" element={<Projects />} />
+          <Route path="/projetos" element={<ProjectList />} />
           <Route path="/formacao" element={<Education />} />
           <Route path="/contato" element={<Contact />} />
         </Routes>

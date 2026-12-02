@@ -54,5 +54,11 @@ export const projects: Project[] = [
     description: "React web application that creates an AI learning path for any user's career goal in the tech industry.",
     language: "JavaScript",
     link: "https://github.com/chingu-voyages/V62-tier1-team-01"
+  },
+  {
+    name: "adasdasd",
+    description: "React web application that creates an AI learning path for any user's career goal in the tech industry.",
+    language: "JavaScript",
+    link: "https://github.com/chingu-voyages/V62-tier1-team-01"
   }
 ]
