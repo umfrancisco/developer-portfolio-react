@@ -1,17 +1,27 @@
 
 .card {
-  padding: 16px;
   position: relative;
+  padding: 16px;
   border: 1px var(--green) solid;
-}
-
-.icon {
-  height: 54px;
-  position: absolute;
-  right: 0;
-  top: 0;
 }
 
 .card img {
   width: 100%;
+}
+
+.content {
+  margin-bottom: 64px;
+}
+
+.tags {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  display: flex;
+  gap: 8px;
+}
+
+.tags span {
+  color: var(--green);
+  font-size: 11px;
 }

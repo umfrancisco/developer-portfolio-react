@@ -7,7 +7,9 @@ function Projects() {
   const numberPages = Math.ceil(projects.length / 3);
   const [page, setPage] = useState(0);
   const [count, setCount] = useState(1);
-  const featured = projects.slice(page, page + 3);
+  const featured = projects
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .slice(page, page + 3);
 
   const scrollTopSmooth = () => {
     window.scrollTo({ behavior: "smooth", top: 0, left: 0 });
