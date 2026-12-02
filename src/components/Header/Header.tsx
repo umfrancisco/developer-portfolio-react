@@ -4,7 +4,6 @@ import styles from "./Header.module.css";
 
 function Header() {
   const [isOpen, setIsOpen] = useState(false);
-  console.log(isOpen);
 
   return (
     <header className={styles.header}>

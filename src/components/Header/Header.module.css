@@ -38,6 +38,10 @@
   color: var(--green);
 }
 
+.links a:global(.active) {
+  color: var(--green);
+}
+
 .toggle {
   display: none;
 }
