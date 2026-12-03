@@ -1,18 +1,33 @@
 
 .about {
   margin: 0 16px;
+  text-align: justify;
 }
 
 .about > h2 {
-  font-family: var(--ibm), monospace;
+  font-family: var(--ibm);
   font-size: 16px;
   font-weight: normal;
   margin: 32px 0;
 }
 
+.about > h4 {
+  font-family: var(--ibm);
+  font-weight: normal;
+  font-size: 16px;
+}
+
+.about span {
+  margin-left: 16px;
+}
+
 .about > p {
   font-family: var(--jetbrains);
   margin: 32px 0;
+}
+
+.about img {
+  height: 32px;
 }
 
 .links {
@@ -29,7 +44,7 @@
   text-decoration: none;
   border: 1px var(--green) solid;
   color: var(--white);
-  font-family: "Share Tech Mono", monospace;
+  font-family: var(--share-tech);
   padding: 4px 6px;
 }
 
@@ -60,6 +75,12 @@
 .techGroup img {
   height: 28px;
   width: auto;
+}
+
+@media (max-width: 768px) {
+  .about > p {
+    font-size: 14px;
+  }
 }
 
 @keyframes scroll {
