@@ -5,7 +5,7 @@
 }
 
 .green {
-  color: #59ff37;
+  color: #89cc7b;
 }
 
 .blue {
@@ -16,17 +16,6 @@
   font-family: var(--ibm);
   font-size: 16px;
   font-weight: normal;
-  margin: 32px 0;
-}
-
-.about > h4 {
-  font-family: var(--ibm);
-  font-weight: normal;
-  font-size: 16px;
-}
-
-.about > p {
-  font-family: var(--jetbrains);
   margin: 32px 0;
 }
 
@@ -78,7 +67,7 @@
 }
 
 @media (max-width: 768px) {
-  .about > p {
+  .about > h2 {
     font-size: 14px;
   }
 }
