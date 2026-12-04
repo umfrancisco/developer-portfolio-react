@@ -5,7 +5,6 @@
 }
 
 .item {
-  border-bottom: 1px var(--gray) dashed;
   padding: 16px 0;
 }
 
