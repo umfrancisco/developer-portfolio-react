@@ -1,0 +1,57 @@
+
+.main {
+  margin: 32px 16px;
+  font-family: var(--jetbrains);
+}
+
+.main img {
+  height: 360px;
+  width: 420px;
+  object-fit: cover;
+}
+
+.section {
+  display: flex;
+  margin: 32px 0;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.text > p {
+  margin: 16px 0;
+}
+
+.img {
+  display: flex;
+  flex-direction: column;
+}
+
+.section p {
+  font-size: 14px;
+  max-width: 420px;
+}
+
+.img > span {
+  display: inline;
+  color: var(--gray);
+  font-size: 11px;
+  margin-top: 8px;
+  font-family: var(--ibm);
+}
+
+@media (max-width: 768px) {
+  .section {
+    display: block;
+    justify-content: center;
+  }
+
+  .img > img {
+    height: 210px;
+    width: 100%;
+  }
+
+  .img {
+    margin: 8px 0;
+  }
+}

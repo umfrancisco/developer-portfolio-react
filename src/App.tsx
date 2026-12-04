@@ -5,6 +5,7 @@ import Footer from "./components/Footer/Footer";
 import Header from "./components/Header/Header";
 import Home from "./components/Home/Home";
 import ProjectList from "./components/ProjectList/ProjectList";
+import MoreAboutMe from "./components/MoreAboutMe/MoreAboutMe";
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/projetos" element={<ProjectList />} />
+          <Route path="/mais-sobre" element={<MoreAboutMe />} />
           <Route path="/formacao" element={<Education />} />
           <Route path="/contato" element={<Contact />} />
         </Routes>
