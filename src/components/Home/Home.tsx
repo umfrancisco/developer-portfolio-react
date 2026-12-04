@@ -4,17 +4,7 @@ import styles from "./Home.module.css";
 function About() {
   return (
     <div className={styles.about}>
-      <h2>&gt;&gt; Bem-vindo, Bienvenido, Welcome, Bienvenue, Willkommen, ようこそ, 欢迎</h2>
-      <h4>&gt;&gt; Sobre mim</h4>
-      <p>
-        Iniciei minha jornada na programação em 2025, por meio dos cursos de Desenvolvimento Full Stack Java da EBAC, 
-        onde desenvolvi meus primeiros projetos e construí uma base em desenvolvimento de software.
-      </p>
-      <p>
-        Atualmente, meus interesses vão além de uma stack específica. Tenho curiosidade pelo desenvolvimento de software 
-        em geral e gosto de aprofundar meus conhecimentos em fundamentos da computação, como programação em C, estruturas 
-        de dados, algoritmos e gerenciamento de memória, além do desenvolvimento web e suas tecnologias.
-      </p>
+      <h2>Bem-vindo, Bienvenido, Welcome, Bienvenue, Willkommen, ようこそ, 欢迎</h2>
       <div className={styles.links}>
         <li>
           <NavLink to="/mais-sobre">Quem sou eu?</NavLink>
