@@ -4,7 +4,9 @@ import styles from "./Home.module.css";
 function About() {
   return (
     <div className={styles.about}>
-      <h2>user@linux:~$ Bem-vindo, Bienvenido, Welcome, Bienvenue, Willkommen, ようこそ, 欢迎</h2>
+      <h2>
+        <span className={styles.green}>user@linux</span>:<span className={styles.blue}>~</span>$ Bem-vindo, Bienvenido, Welcome, Bienvenue, Willkommen, ようこそ, 欢迎
+      </h2>
       <div className={styles.links}>
         <li>
           <NavLink to="/mais-sobre">Quem sou eu?</NavLink>

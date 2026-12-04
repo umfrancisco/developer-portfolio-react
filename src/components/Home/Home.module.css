@@ -4,6 +4,14 @@
   text-align: justify;
 }
 
+.green {
+  color: #59ff37;
+}
+
+.blue {
+  color: #8779ff;
+}
+
 .about > h2 {
   font-family: var(--ibm);
   font-size: 16px;
@@ -15,10 +23,6 @@
   font-family: var(--ibm);
   font-weight: normal;
   font-size: 16px;
-}
-
-.about span {
-  margin-left: 16px;
 }
 
 .about > p {
