@@ -4,7 +4,7 @@ import ProjectItem from "../ProjectItem/ProjectItem";
 import styles from "./ProjectList.module.css";
 
 function Projects() {
-  const PROJECTS_PER_PAGE = 2;
+  const PROJECTS_PER_PAGE = 4;
   const numberPages = Math.ceil(projects.length / PROJECTS_PER_PAGE);
   const [page, setPage] = useState(0);
   const [count, setCount] = useState(1);
