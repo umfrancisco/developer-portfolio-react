@@ -22,16 +22,17 @@
   font-size: 14px;
 }
 
-.link {
+.link a {
   text-decoration: none;
   color: var(--gray);
-}
-
-.link > p {
-  display: flex;
-  justify-content: end;
   font-size: 11px;
   margin: 8px 0;
+}
+
+.link > div {
+  display: flex;
+  justify-content: end;
+  gap: 16px;
 }
 
 .tags {

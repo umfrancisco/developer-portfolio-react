@@ -4,6 +4,7 @@ export type Project = {
   name: string;
   description: string;
   tech: string[];
-  link: string;
+  githubUrl: string;
+  deplyUrl?: string;
   imgUrl: string;
 };
