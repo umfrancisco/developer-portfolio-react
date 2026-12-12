@@ -52,5 +52,13 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/chingu-voyages/V62-tier1-team-01",
     deplyUrl: "https://nexa-ai-learning-path.netlify.app/",
     imgUrl: "https://raw.githubusercontent.com/umfrancisco/developer-portfolio-react/refs/heads/main/src/assets/v62-tier1-team-01.png",
+  },
+  {
+    id: 7,
+    name: "linux-homelab-docker-prometheus-grafana",
+    description: "O projeto implementa uma infraestrutura de servidor Linux com acesso remoto e monitoramento centralizado, utilizando Docker, Prometheus e Grafana para acompanhar o uso de CPU, memória, disco, rede e recursos de containers. É útil para desenvolvedores e administradores de sistemas que desejam monitorar a saúde da infraestrutura, identificar problemas de desempenho e aprimorar a gestão de ambientes Linux.",
+    tech: ["Linux", "Docker", "Prometheus", "Grafana"],
+    githubUrl: "https://github.com/umfrancisco/linux-homelab-docker-prometheus-grafana",
+    imgUrl: "",
   }
 ]
